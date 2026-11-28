@@ -672,14 +672,15 @@ ul, ol {
   border-radius: var(--radius-lg);
   overflow: hidden;
   aspect-ratio: 4 / 3;
-  background-color: var(--bg-tertiary);
+  background-color: var(--color-navy);
 }
 
 .hero-image-wrapper img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 30%;
+  object-fit: contain;
+  object-position: center center;
+  display: block;
 }
 
 .hero-image-badge {
@@ -727,19 +728,33 @@ ul, ol {
   display: block;
 }
 
+.hero-slide picture,
+.hero-image-wrapper picture,
+.car-card-img-wrapper picture,
+.service-card-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .hero-slide-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center center;
   display: block;
 }
 
 .hero-slide-img.ertiga-slide {
-  object-position: center 30%;
+  object-position: center center;
 }
 
 .hero-slide-img.hyundai-slide {
-  object-position: center 48%;
+  object-position: center center;
+}
+
+.hero-slide-img.scorpio-slide {
+  object-position: center center;
 }
 
 .hero-carousel-btn {
@@ -1037,19 +1052,21 @@ ul, ol {
 .car-card-img-wrapper {
   position: relative;
   aspect-ratio: 16 / 11;
-  background-color: var(--bg-tertiary);
+  background-color: var(--color-navy);
   overflow: hidden;
 }
 
 .car-card-img-wrapper img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform var(--transition-slow);
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+  transition: none;
 }
 
 .car-card:hover .car-card-img-wrapper img {
-  transform: scale(1.04);
+  transform: none;
 }
 
 .car-badge {
@@ -1058,6 +1075,7 @@ ul, ol {
   left: 14px;
   background-color: rgba(15, 41, 66, 0.88);
   color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(4px);
   padding: 5px 12px;
   border-radius: var(--radius-full);
@@ -1065,6 +1083,15 @@ ul, ol {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+/* Mandatory Vehicle Image Containment Specification */
+.vehicle-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
 }
 
 .car-badge-amber {
@@ -1308,7 +1335,8 @@ ul, ol {
 .service-card-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center center;
   display: block;
 }
 
@@ -1774,8 +1802,8 @@ ul, ol {
 .spotlight-card img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 60%;
+  object-fit: contain;
+  object-position: center center;
   display: block;
 }
 
