@@ -82,13 +82,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // Update placeholder or labels dynamically if needed
         var dropInput = document.getElementById('enquiryDrop');
-        if (dropInput) {
-          if (selectedTripType.indexOf('Airport') !== -1) {
-            dropInput.placeholder = 'e.g. Patna Airport / Patna Junction';
-          } else if (selectedTripType.indexOf('Outstation') !== -1) {
-            dropInput.placeholder = 'e.g. Gaya, Bodh Gaya, Rajgir, Muzaffarpur';
-          } else {
-            dropInput.placeholder = 'e.g. Kankarbagh, Boring Road, Bailey Road';
+        var outstationNotice = document.getElementById('outstationFareNotice');
+        if (selectedTripType.indexOf('Outstation') !== -1) {
+          if (dropInput) dropInput.placeholder = 'e.g. Gaya, Bodh Gaya, Rajgir, Muzaffarpur';
+          if (outstationNotice) outstationNotice.style.display = 'block';
+        } else {
+          if (outstationNotice) outstationNotice.style.display = 'none';
+          if (dropInput) {
+            if (selectedTripType.indexOf('Airport') !== -1) {
+              dropInput.placeholder = 'e.g. Patna Airport / Patna Junction';
+            } else {
+              dropInput.placeholder = 'e.g. Kankarbagh, Boring Road, Bailey Road';
+            }
           }
         }
       });
@@ -162,10 +167,15 @@ document.addEventListener('DOMContentLoaded', function () {
         '• Travel Date: ' + travelDate,
         '• Preferred Time: ' + travelTime,
         '• Customer Name: ' + customerName,
-        '• Mobile Number: ' + customerPhone,
-        '',
-        'Please confirm vehicle availability and travel details. Thank you!'
+        '• Mobile Number: ' + customerPhone
       ];
+
+      if (selectedTripType.indexOf('Outstation') !== -1) {
+        lines.push('• Outstation Fare Policy: 200 KM minimum billing applies. (Swift Dzire ₹12/km, Ertiga/XL6 ₹15/km, Innova Crysta ₹18/km)');
+      }
+
+      lines.push('');
+      lines.push('Please confirm vehicle availability and travel details. Thank you!');
 
       var messageText = lines.join('\n');
       var whatsappUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(messageText);

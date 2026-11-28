@@ -239,12 +239,28 @@
                   <li class="service-pill">Chapra</li>
                 </ul>
 
-                <div class="service-fare-mini-badge" style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed rgba(16, 185, 129, 0.4); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
-                  <span style="font-size: 0.8125rem; font-weight: 700; color: #047857; display: inline-flex; align-items: center; gap: 5px;">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                    Rates from ₹12/km • Min. 200 KM
-                  </span>
-                  <a href="#outstationFares" style="font-size: 0.75rem; font-weight: 700; color: var(--color-navy); text-decoration: underline;">View Full Rates ↓</a>
+                <div class="service-outstation-rates">
+                  <div class="service-details-label" style="margin-top: 12px; margin-bottom: 8px;">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Outstation Vehicle Rates (Min. 200 KM / Booking)
+                  </div>
+                  <div class="service-rate-rows">
+                    <div class="service-rate-row">
+                      <span>Swift Dzire</span>
+                      <strong>₹12/km <small>(Min. ₹2,400)</small></strong>
+                    </div>
+                    <div class="service-rate-row">
+                      <span>Maruti Ertiga / XL6</span>
+                      <strong>₹15/km <small>(Min. ₹3,000)</small></strong>
+                    </div>
+                    <div class="service-rate-row">
+                      <span>Toyota Innova Crysta</span>
+                      <strong>₹18/km <small>(Min. ₹3,600)</small></strong>
+                    </div>
+                  </div>
+                  <p class="service-rate-note">
+                    * Minimum billing distance for outstation trips is 200 KM. Tolls, parking and other applicable travel expenses may be charged separately.
+                  </p>
                 </div>
               </div>
 
@@ -462,213 +478,6 @@
 
         </div>
 
-        <!-- OFFICIAL OUTSTATION TAXI FARE STRUCTURE -->
-        <div class="outstation-fares-strip" id="outstationFares">
-          <div class="outstation-strip-header">
-            <div>
-              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;">
-                <span class="badge badge-amber">Official Fare Structure</span>
-                <span class="badge badge-navy">Outstation Taxi Service</span>
-              </div>
-              <h3 class="outstation-strip-title">Vehicle-Wise Outstation Taxi Rates</h3>
-              <p class="outstation-strip-subtitle">Transparent per-kilometer highway billing from Patna to destinations across Bihar and neighboring states.</p>
-            </div>
-            <div class="outstation-min-badge">
-              <div class="min-badge-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              </div>
-              <div>
-                <div class="min-badge-kicker">Minimum Distance Policy</div>
-                <div class="min-badge-highlight">200 KM Minimum Billing / Booking</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="outstation-fares-grid">
-            <!-- VEHICLE 1: Swift Dzire -->
-            <div class="outstation-fare-card">
-              <div>
-                <div class="fare-card-top">
-                  <div>
-                    <h4 class="fare-vehicle-name">Swift Dzire</h4>
-                    <span class="fare-vehicle-type">Compact Sedan • 4 Passengers</span>
-                  </div>
-                  <span class="badge badge-emerald" style="padding: 2px 8px; font-size: 0.6875rem;">Budget Choice</span>
-                </div>
-
-                <div class="fare-rate-box">
-                  <div class="fare-rate-main">
-                    <span class="fare-rate-price">₹12</span>
-                    <span class="fare-rate-unit">/ km</span>
-                  </div>
-                  <div style="font-size: 0.75rem; color: #64748B; margin-top: 2px;">Transparent Per KM Highway Rate</div>
-                </div>
-
-                <div class="fare-min-calc">
-                  <div class="fare-min-label">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
-                    Minimum Base Fare (200 KM)
-                  </div>
-                  <div class="fare-min-price">
-                    ₹2,400
-                    <span class="fare-min-formula">(200 KM × ₹12)</span>
-                  </div>
-                </div>
-
-                <p class="fare-card-features">
-                  Air-conditioned, comfortable boot space, experienced highway driver. Ideal for solo travel, couples, and small families.
-                </p>
-              </div>
-
-              <a href="https://wa.me/919430509122?text=Hello%20Bihar%20Cab%2C%20I%20would%20like%20to%20enquire%20about%20Outstation%20booking%20for%20Swift%20Dzire%20(%E2%82%B912%2Fkm%2C%20Min%20200%20KM)." target="_blank" rel="noopener noreferrer" class="fare-card-btn" aria-label="Enquire on WhatsApp for Swift Dzire Outstation">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.496 2 2 6.496 2 12.031c0 1.836.5 3.551 1.371 5.035L2 22l5.094-1.336a9.98 9.98 0 0 0 4.937 1.305h.004c5.531 0 10.027-4.496 10.027-10.031 0-2.68-1.043-5.195-2.941-7.094A9.97 9.97 0 0 0 12.031 2zm5.836 14.195c-.242.68-1.41 1.309-1.953 1.352-.527.043-1.215.062-3.488-.887-2.906-1.215-4.781-4.184-4.926-4.383-.145-.195-1.18-1.57-1.18-2.992 0-1.422.742-2.121 1.008-2.41.266-.289.582-.363.777-.363.195 0 .387 0 .559.012.18.012.422-.066.656.496.242.582.828 2.02.902 2.168.074.148.121.328.023.523-.098.195-.148.316-.293.488-.148.176-.312.391-.445.527-.148.148-.305.312-.133.605.172.293.766 1.262 1.645 2.043 1.129 1.004 2.082 1.316 2.375 1.465.293.148.465.129.637-.07.172-.195.742-.863.938-1.156.195-.293.391-.242.656-.148.266.098 1.688.797 1.977.941.289.148.484.223.559.348.07.129.07.742-.172 1.422z"/></svg>
-                Enquire Dzire
-              </a>
-            </div>
-
-            <!-- VEHICLE 2: Maruti Ertiga -->
-            <div class="outstation-fare-card popular-card">
-              <div>
-                <div class="fare-card-top">
-                  <div>
-                    <h4 class="fare-vehicle-name">Maruti Ertiga</h4>
-                    <span class="fare-vehicle-type">Spacious MPV • 7 Seater</span>
-                  </div>
-                  <span class="badge badge-amber" style="padding: 2px 8px; font-size: 0.6875rem;">Most Popular</span>
-                </div>
-
-                <div class="fare-rate-box">
-                  <div class="fare-rate-main">
-                    <span class="fare-rate-price">₹15</span>
-                    <span class="fare-rate-unit">/ km</span>
-                  </div>
-                  <div style="font-size: 0.75rem; color: #64748B; margin-top: 2px;">Transparent Per KM Highway Rate</div>
-                </div>
-
-                <div class="fare-min-calc">
-                  <div class="fare-min-label">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
-                    Minimum Base Fare (200 KM)
-                  </div>
-                  <div class="fare-min-price">
-                    ₹3,000
-                    <span class="fare-min-formula">(200 KM × ₹15)</span>
-                  </div>
-                </div>
-
-                <p class="fare-card-features">
-                  7-seater layout, roof carrier luggage facility, rear AC vents. Our top recommendation for family tours & pilgrimage groups.
-                </p>
-              </div>
-
-              <a href="https://wa.me/919430509122?text=Hello%20Bihar%20Cab%2C%20I%20would%20like%20to%20enquire%20about%20Outstation%20booking%20for%20Maruti%20Ertiga%20(%E2%82%B915%2Fkm%2C%20Min%20200%20KM)." target="_blank" rel="noopener noreferrer" class="fare-card-btn" aria-label="Enquire on WhatsApp for Maruti Ertiga Outstation">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.496 2 2 6.496 2 12.031c0 1.836.5 3.551 1.371 5.035L2 22l5.094-1.336a9.98 9.98 0 0 0 4.937 1.305h.004c5.531 0 10.027-4.496 10.027-10.031 0-2.68-1.043-5.195-2.941-7.094A9.97 9.97 0 0 0 12.031 2zm5.836 14.195c-.242.68-1.41 1.309-1.953 1.352-.527.043-1.215.062-3.488-.887-2.906-1.215-4.781-4.184-4.926-4.383-.145-.195-1.18-1.57-1.18-2.992 0-1.422.742-2.121 1.008-2.41.266-.289.582-.363.777-.363.195 0 .387 0 .559.012.18.012.422-.066.656.496.242.582.828 2.02.902 2.168.074.148.121.328.023.523-.098.195-.148.316-.293.488-.148.176-.312.391-.445.527-.148.148-.305.312-.133.605.172.293.766 1.262 1.645 2.043 1.129 1.004 2.082 1.316 2.375 1.465.293.148.465.129.637-.07.172-.195.742-.863.938-1.156.195-.293.391-.242.656-.148.266.098 1.688.797 1.977.941.289.148.484.223.559.348.07.129.07.742-.172 1.422z"/></svg>
-                Enquire Ertiga
-              </a>
-            </div>
-
-            <!-- VEHICLE 3: Maruti XL6 -->
-            <div class="outstation-fare-card">
-              <div>
-                <div class="fare-card-top">
-                  <div>
-                    <h4 class="fare-vehicle-name">Maruti XL6</h4>
-                    <span class="fare-vehicle-type">Premium MPV • 6 Seater</span>
-                  </div>
-                  <span class="badge badge-navy" style="padding: 2px 8px; font-size: 0.6875rem;">Captain Seats</span>
-                </div>
-
-                <div class="fare-rate-box">
-                  <div class="fare-rate-main">
-                    <span class="fare-rate-price">₹15</span>
-                    <span class="fare-rate-unit">/ km</span>
-                  </div>
-                  <div style="font-size: 0.75rem; color: #64748B; margin-top: 2px;">Transparent Per KM Highway Rate</div>
-                </div>
-
-                <div class="fare-min-calc">
-                  <div class="fare-min-label">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
-                    Minimum Base Fare (200 KM)
-                  </div>
-                  <div class="fare-min-price">
-                    ₹3,000
-                    <span class="fare-min-formula">(200 KM × ₹15)</span>
-                  </div>
-                </div>
-
-                <p class="fare-card-features">
-                  Dedicated 2nd-row captain seats, premium styling, smooth highway suspension. Excellent choice for corporate & comfortable cruising.
-                </p>
-              </div>
-
-              <a href="https://wa.me/919430509122?text=Hello%20Bihar%20Cab%2C%20I%20would%20like%20to%20enquire%20about%20Outstation%20booking%20for%20Maruti%20XL6%20(%E2%82%B915%2Fkm%2C%20Min%20200%20KM)." target="_blank" rel="noopener noreferrer" class="fare-card-btn" aria-label="Enquire on WhatsApp for Maruti XL6 Outstation">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.496 2 2 6.496 2 12.031c0 1.836.5 3.551 1.371 5.035L2 22l5.094-1.336a9.98 9.98 0 0 0 4.937 1.305h.004c5.531 0 10.027-4.496 10.027-10.031 0-2.68-1.043-5.195-2.941-7.094A9.97 9.97 0 0 0 12.031 2zm5.836 14.195c-.242.68-1.41 1.309-1.953 1.352-.527.043-1.215.062-3.488-.887-2.906-1.215-4.781-4.184-4.926-4.383-.145-.195-1.18-1.57-1.18-2.992 0-1.422.742-2.121 1.008-2.41.266-.289.582-.363.777-.363.195 0 .387 0 .559.012.18.012.422-.066.656.496.242.582.828 2.02.902 2.168.074.148.121.328.023.523-.098.195-.148.316-.293.488-.148.176-.312.391-.445.527-.148.148-.305.312-.133.605.172.293.766 1.262 1.645 2.043 1.129 1.004 2.082 1.316 2.375 1.465.293.148.465.129.637-.07.172-.195.742-.863.938-1.156.195-.293.391-.242.656-.148.266.098 1.688.797 1.977.941.289.148.484.223.559.348.07.129.07.742-.172 1.422z"/></svg>
-                Enquire XL6
-              </a>
-            </div>
-
-            <!-- VEHICLE 4: Toyota Innova Crysta -->
-            <div class="outstation-fare-card">
-              <div>
-                <div class="fare-card-top">
-                  <div>
-                    <h4 class="fare-vehicle-name">Toyota Innova Crysta</h4>
-                    <span class="fare-vehicle-type">Executive MPV • 7/8 Seater</span>
-                  </div>
-                  <span class="badge badge-emerald" style="padding: 2px 8px; font-size: 0.6875rem;">Executive Fleet</span>
-                </div>
-
-                <div class="fare-rate-box">
-                  <div class="fare-rate-main">
-                    <span class="fare-rate-price">₹18</span>
-                    <span class="fare-rate-unit">/ km</span>
-                  </div>
-                  <div style="font-size: 0.75rem; color: #64748B; margin-top: 2px;">Transparent Per KM Highway Rate</div>
-                </div>
-
-                <div class="fare-min-calc">
-                  <div class="fare-min-label">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
-                    Minimum Base Fare (200 KM)
-                  </div>
-                  <div class="fare-min-price">
-                    ₹3,600
-                    <span class="fare-min-formula">(200 KM × ₹18)</span>
-                  </div>
-                </div>
-
-                <p class="fare-card-features">
-                  Top-tier comfort, exceptional highway stability, expansive luggage volume. Preferred for VIP transfers, wedding family travel & long tours.
-                </p>
-              </div>
-
-              <a href="https://wa.me/919430509122?text=Hello%20Bihar%20Cab%2C%20I%20would%20like%20to%20enquire%20about%20Outstation%20booking%20for%20Toyota%20Innova%20Crysta%20(%E2%82%B918%2Fkm%2C%20Min%20200%20KM)." target="_blank" rel="noopener noreferrer" class="fare-card-btn" aria-label="Enquire on WhatsApp for Innova Crysta Outstation">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.496 2 2 6.496 2 12.031c0 1.836.5 3.551 1.371 5.035L2 22l5.094-1.336a9.98 9.98 0 0 0 4.937 1.305h.004c5.531 0 10.027-4.496 10.027-10.031 0-2.68-1.043-5.195-2.941-7.094A9.97 9.97 0 0 0 12.031 2zm5.836 14.195c-.242.68-1.41 1.309-1.953 1.352-.527.043-1.215.062-3.488-.887-2.906-1.215-4.781-4.184-4.926-4.383-.145-.195-1.18-1.57-1.18-2.992 0-1.422.742-2.121 1.008-2.41.266-.289.582-.363.777-.363.195 0 .387 0 .559.012.18.012.422-.066.656.496.242.582.828 2.02.902 2.168.074.148.121.328.023.523-.098.195-.148.316-.293.488-.148.176-.312.391-.445.527-.148.148-.305.312-.133.605.172.293.766 1.262 1.645 2.043 1.129 1.004 2.082 1.316 2.375 1.465.293.148.465.129.637-.07.172-.195.742-.863.938-1.156.195-.293.391-.242.656-.148.266.098 1.688.797 1.977.941.289.148.484.223.559.348.07.129.07.742-.172 1.422z"/></svg>
-                Enquire Crysta
-              </a>
-            </div>
-          </div>
-
-          <!-- Prominent Policy Note -->
-          <div class="outstation-policy-box">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 1px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            <div>
-              <strong>Important Outstation Billing Policy:</strong> Minimum billing distance for outstation trips is 200 KM. Tolls, parking and other applicable travel expenses may be charged separately. Additional applicable charges, such as tolls, parking and other agreed travel expenses, may be extra.
-            </div>
-          </div>
-
-          <div class="outstation-strip-footer">
-            <span style="display: inline-flex; align-items: center; gap: 6px;">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Includes commercial yellow-plate vehicle, dedicated verified driver, AC & fuel.
-            </span>
-            <a href="tel:+919430509122" style="font-weight: 700; color: var(--color-navy); display: inline-flex; align-items: center; gap: 6px;">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Call Outstation Desk: +91 94305 09122
-            </a>
-          </div>
-        </div>
 
         <!-- COMPACT LOCAL HOURLY PACKAGES STRIP -->
         <div class="hourly-packages-strip">
